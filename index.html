@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Init</title>
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;700&display=swap" rel="stylesheet">
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link  rel="stylesheet" href="one.css">
+        <script  type="module" src="two.js"defer></script>
+    </head>
+    <body>
+        <div id="sms" class="sms1">Данные отправлены !</div>
+        <div id="top"class="scroll-up"><a href="#banner" id="top1" >&uarr;</a></div>
+        <div id="windowBurger" class="hidden2">
+                <div class="none"><a href=''>Главная</a></div>
+            <div class='none'><a href='#My_'>О себе</a></div>
+            <div class="none"><a href="#contact1">Контакты</a></div>
+            <div class="other"><a href='#services'>Услуги</a></div>
+            <div class="other"><a href='#faq'>Частые вопросы</a></div>
+        </div>
+        <div class="hidden" id="overlay"></div>
+        <div id="window" class="hidden">
+            <button id="close" type="button">✕</button><br>
+            <form id="contactForm">
+                <input id="names" type="text" placeholder="Введите имя, пожалуйста"><br>
+                <input id="email" type="email" placeholder="Электронная почта"><br>
+                <input id="phone" type="tel" placeholder="Номер телефона"><br>
+                <button  id="send"  type="submit">Отправить</button>
+                <h2 id="error" class="errors">Пожалуйста, заполните все поля</h2>
+            </form>
+        </div>
+        <div id="banner">
+            <div id="home"><a href=''>Главная</a></div>
+            <div id="nav-about"><a href='#My_'>О себе</a></div>
+            <div id="contact"><a href="#contact1">Контакты</a></div>
+            <div class="telegram"><a href="https://t.me/R1ckBlt">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="#ddd">
+        <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.295-.6.295-.002 0-.003 0-.005 0l.213-3.054 5.56-5.022c.24-.213-.054-.334-.373-.121l-6.87 4.326-2.96-.924c-.64-.203-.658-.64.135-.954l11.566-4.458c.538-.196 1.006.128.832.938z"/>
+    </svg>
+</a></div>
+            <div class="telegram"><a href="mailto:твой@gmail.com">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="#ddd">
+        <path d="M12 12.713l-11.985-9.713h23.97l-11.985 9.713zm0 2.574l-12-9.725v15.438h24v-15.438l-12 9.725z"/>
+    </svg>
+</a></div>
+            <div class="telegram"><a href="https://github.com/saoikirito" target="_blank">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="#ddd">
+        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+    </svg>
+</a></div>
+        <button id="burgerMenu" class="menu">
+            <span class="line"></span>
+            <span class="line"></span>
+            <span class="line"></span>
+        </button>
+        
+        </div>
+        <h1 id="name">Никита</h1>
+        <h2 id='rab'>Frontend Developer | Создание сайтов</h2>
+        <h2 id="hello">Не продаю иллюзий. Создаю сайты, которые работают, а не просто выглядят. Твой сайт - не твоя гордость. Твой сайт - это инструмент. Давай сделаем его острым.</h2>
+        <button id="discuss">Обсудить проект</button>
+        <div id="phon">
+            <div id="servicesCkroll">
+                <div id="text">
+                    HTML   •   CSS   •   JavaScript   •   Flexbox   •   localStorage   •
+                    HTML   •   CSS   •   JavaScript   •   Flexbox   •   localStorage   •
+                </div>
+            </div>
+        <div id="services">Услуги</div>
+        <div id="kombo">
+            <div class="lending">
+                <h1>Лендинг</h1>
+                <h2>Вам нужно продать один продукт или услугу, и не нужен целый сайт. Сделаю страницу, которая соберёт заявки.</h2>
+            </div>
+            <div class="lending">
+                <h1>Сайт-визитка</h1>
+                <h2>Вы эксперт или мастер, и клиенты должны быстро понять, кто вы и как с вами связаться. Сделаю так, чтобы вас нашли и выбрали.</h2>
+            </div>
+            <div class="lending">
+                <h1>Многостраничный сайт</h1>
+                <h2>Вам нужно больше, чем одна страница: каталог, блог, портфолио. Сделаю сайт, который можно наполнять и расширять.</h2>
+            </div>
+            <div class="lending">
+                <h1>Доработка и исправления</h1>
+                <h2>Ваш сайт уже есть, но он криво выглядит, плохо работает. Найду проблему и исправлю.</h2>
+            </div>
+        </div>
+         <div class="about-container" id="My_"> 
+        <div id="My">
+            <div id="My1" >О себе</div>
+            <div id="My2">Меня зовут Никита. Я Frontend-разработчик. Создаю сайты на HTML, CSS и JavaScript. Верстаю адаптивно, без конструкторов и шаблонов. Мне не всё равно, как работает продукт - я делаю инструменты, которые решают задачу, а не просто висят в интернете.</div>
+            <div id="My3">Почему я? Я не останавливаюсь, пока не доберусь до сути. Если не знаю - узнаю. Если не умею - научусь. Мои проекты - это чистый код, инженерный подход и минимум иллюзий.</div> 
+        </div>
+        <div id="square">
+            <h2 id="skills">Мои навыки</h2>
+            <ol id="table">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Адаптивная вёрстка</li>
+                <li>Работа с API</li>
+                <li>Flexbox</li>
+                <li>localStorage</li>
+            </ol>
+        </div>
+        </div> 
+        <div id="faq">FAQ</div>
+        <div id="request">
+            <div class="faq-request">
+                <span>Сколько стоит сайт ?</span>
+                <span class="plus">+</span>
+            </div>
+            <div class="faq-request1">- Цена зависит от задачи, свяжитесь со мной - обсудим.</div>
+            <div class="faq-request">
+                <span>Сколько времени займёт разработка ?</span>
+                <span class="plus">+</span>
+            </div>
+            <div class="faq-request1">- Зависит от сложности. Лединг - 2-3 дня, многостраничный сайт - от недели.</div>
+            <div class="faq-request">
+                <span>Нужно ли мне покупать хостинг и домен ?</span>
+                <span class="plus">+</span>
+            </div>
+            <div class="faq-request1">- Да, но я помогу выбрать и настроить. Это не входит в стоимость разработки, но я объясню, как это сделать.</div>
+            <div class="faq-request">
+                <span>Что нужно от меня, чтобы начать работу ?</span>
+                <span class="plus">+</span>
+            </div>
+            <div class="faq-request1">- Текст, фотографии, примеры сайтов, которые вам нравятся. Если ничего нет - помогу с контентом.</div>
+            <div class="faq-request">
+                <span>Будет ли сайт работать на телефоне ?</span>
+                <span class="plus">+</span>
+            </div>
+            <div class="faq-request1">- Да, все мои сайты адаптивные. Корректно отображаются на любых устройствах.</div>
+        </div> 
+        <footer id="footer">
+            <div id="contact1">
+                <h1 id="h11">Контакты</h1>
+                <a href="https://t.me/R1ckBlt" target="_blank">Telegram</a><br>
+                <a href="mailto:твой@gmail.com" target="_blank">Email</a><br>
+                <a href="https://github.com/saoikirito" target="_blank">GitHub</a>
+            </div>
+            <div id="end">© 2026 Никита. Все права защищены.</div>
+        </footer>
+        </div>
+        
+    </body>
+        
+</html>

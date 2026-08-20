@@ -1,0 +1,687 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Cormorant', serif;
+}
+html{
+    scroll-behavior: smooth;
+    font-size: 115%;
+    margin:0;
+    padding:0;
+}
+a{
+    color:white;
+    text-decoration: none;
+
+
+}
+a:hover{
+    color:white;
+    text-decoration:underline;
+    text-underline-offset: 1rem;
+}
+
+body{
+    background-image: url('i.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    color:white;
+    margin:0;
+    padding:0;
+}
+body::before{
+    content:'' ;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.2);
+    z-index: -1;
+
+}
+#banner{
+    display: flex;
+    position: relative;
+    z-index: 80;
+    color: white;
+    font-size: 30px;
+    align-items: center;
+    font-family: "Exo 2", sans-serif;
+    background: rgb(0, 0, 0);
+    width: 100%;
+    height: 5rem;
+    padding-left: 19rem;
+    opacity: 0.4;
+    margin-top: 0px;
+}
+#home, #nav-about, #proects, #contact{
+    padding: 0 30px;
+    position:relative;
+    z-index: 200;
+    color:white;
+}
+.telegram{
+    margin-top: 15px;
+    padding-left: 15px;
+}
+
+#name{
+    margin: 200px 0 0 200px;
+    font-size: 100px;
+    line-height: 0.5;
+}
+#rab{
+    margin-left: 13%;
+    color:white;
+}
+#hello{
+    color: white;
+    margin-left: 200px;
+    padding-right: 49%;
+}
+#My{
+    display: flex;
+    flex-direction: column;
+    margin-left: 200px;
+    font-size: 30px;
+    gap:40px;
+    margin-right: 4rem;
+}
+#My1, #My2, #My3{
+    flex: 1;
+}
+#My1{
+    font-size:55px;
+}
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    backdrop-filter: blur(90px);
+    margin-top:2rem;
+    padding-bottom: 10rem;
+}
+#square{
+    background: red;
+    margin-right: 30px;
+    width: 170%;
+    text-align: center;
+    height: 38rem;
+    margin-top:5rem;
+    border-radius: 20px;
+    background: rgba(0, 0, 0, 0.4);
+}
+#skills{
+    color:#18c00f;
+    font-size: 2rem;
+}
+#table{
+    color:white;
+    list-style: none;
+    padding: 0;
+}
+li{
+    border-radius: 15px;
+    font-size: 25px;
+    margin-top: 1.7rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    background: rgba(0, 0, 0, 0.4);
+    margin-left: 20px;
+    margin-right: 20px;
+}
+ol{
+    counter-reset: skills-counter;
+    padding-left: 0;
+}
+ol li{
+    counter-increment: skills-counter;
+    position: relative;
+    padding-left: 50px;
+}
+
+ ol li::before{
+    content:counter(skills-counter);
+    color: #cccccc;
+    font-weight: bold;
+    font-size: 1rem;
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+ol li:hover::before, li:hover{
+    color:#18c00f;
+    margin-left: 20px;
+    transition: 0.3s;
+    font-size:1.46rem;
+}
+li:hover{
+    background: rgba(0, 0, 0, 0.6);
+}
+
+#discuss{
+    color:black;
+    background-color: red;
+    width: 14rem;
+    height: 3rem;
+    margin-left: 11rem;
+    border: none;
+    border-radius: 15px;
+    font-size: 1.25rem;
+    font-weight:900;
+}
+#discuss:hover{
+    cursor: pointer;
+}
+
+#window{
+    position: fixed;
+    z-index: 1000;
+    width: 30rem;
+    height: 34rem;
+    background: rgb(18, 0, 58);
+    border-radius: 20px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    backdrop-filter:blur(10px);
+}
+#overlay{
+    position:fixed;
+    z-index: 999;
+    width:100%;
+    height:100%;
+    backdrop-filter: blur(20px);
+
+}
+#close{
+    margin-top:0.5rem;
+    margin-left:27rem;
+    font-size: 2rem;
+    background: rgb(18, 0, 58);
+    color:white;
+    border:none;
+}
+#close:hover{
+    color:red;
+}
+
+#names, #email, #phone{
+    color:white;
+    background: none;
+    border: none;
+    border: 1px solid white;
+    width:25rem;
+    margin-left: 2.5rem;
+    height:3.5rem;
+    font-size: 1.5rem;
+    margin-top: 3rem;
+    padding-left: 1rem;
+}
+#names:hover, #email:hover, #phone:hover{
+    border-color: red;
+}
+
+#send{
+    margin: 1rem 2.5rem;
+    width: 25rem;
+    height: 3rem;
+    font-size: 1.5rem;
+    background-color: red;
+    color:white;
+}
+.hidden, .hidden2{
+    display: none;
+}
+#error{
+    margin-top: 2rem;
+    margin-left: 3.8rem;
+    color:red;
+}
+.errors{
+    display: none;
+}
+#burgerMenu{
+    margin-left: 25rem;
+    background: none;
+    border:none;
+    margin-top:0.4rem;
+    
+}
+#burgerMenu:hover{
+    cursor:pointer;
+}
+.line{
+    display: block;
+    width:2rem;
+    margin-top: 0.5rem;
+    background: white;
+    height: 0.1rem;
+    transition:0.3s;
+}
+.menu{
+    .line:nth-child(1){
+        margin-top:30%;
+        transform: translateY(50%);
+        rotate:45deg;
+        transition:0.3s;
+    }
+    .line:nth-child(2){
+        opacity: 0;
+    }
+    .line:nth-child(3){
+        margin-top: -30%;
+        transform: translateY(-50%);
+        rotate: -45deg;
+        transition:0.3s;
+    }
+    
+}
+#windowBurger{
+    position: absolute;
+    z-index: 800;
+    margin:5rem 60rem;
+    background-color: rgba(0, 0, 0, 0.95);
+    width: 20rem;
+    height:26rem;
+    text-align: center;
+    border-radius: 10px;
+    
+}
+.other, .none{
+    margin-top:2rem;
+    font-size: 1.5rem;
+}
+#phon{
+    width:100%;
+    height:auto;
+    backdrop-filter: blur(90px);
+}
+#servicesCkroll{
+    width:100%;
+    overflow: hidden;
+    white-space: nowrap;
+    border-top: 2px solid #c9a84c;
+    border-bottom: 2px solid #c9a84c;
+    padding: 10px 0;
+    font-size: 2rem;
+    margin-top:20rem;
+}
+#text{
+    display: inline-block;
+    animation: ckrollText 30s linear infinite;
+}
+@keyframes ckrollText{
+    0%{
+        transform: translateX(0);
+    }
+    100%{
+        transform: translateX(50%);
+    }
+}
+#services{
+    font-size: 3rem;
+    margin-left: 200px;
+    margin-top:2rem;
+}
+#kombo{
+    display:flex;
+    flex-wrap: wrap;
+    gap:0.1rem;
+}
+.lending{
+    width: 20.5rem;
+    background: rgba(0, 0, 0, 0.4);
+    height:auto;
+    margin: 3rem;
+    border: 2px rgba(255, 188, 3, 0.741) solid;
+    padding: 1rem;
+    border-radius: 20px;
+    transform: translateY(50px);
+    opacity: 0;
+}
+.lending h1{
+        text-align: center;
+    }
+.lending:hover{
+    font-size:100.1%;
+    border: 3px rgba(255, 188, 3, 0.741) solid;
+}
+.lending.visible{
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.5s ease, transform 0.5s ease; 
+}
+#top{
+    position: fixed;
+    z-index: 800;
+    margin-top: 43%;
+    margin-left: 90%;
+    font-size: 2rem;
+    width:3rem;
+    height: 3rem;
+    background-color: red;
+    text-align: center;
+    border-radius: 100px;
+}
+#top1{
+    font-size:2rem;
+    background:none;
+    border:none;
+    text-decoration: none;
+    padding: 0.1rem 1rem 0.7rem 1rem;
+    border-radius: 100px;
+}
+.scroll-up{
+    display: none;
+}
+#faq{
+    margin-left: 200px;
+    font-size: 2.5rem;
+    margin-top: 2rem;
+}
+.faq-request{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    height:4rem;
+    background-color: rgba(0, 0, 0, 0.6);
+    margin: 2rem 0 0 2rem;
+    align-items: center;
+    padding-left: 5rem;
+    padding-right: 2rem;
+    font-size: 2rem;
+    border: 2px  rgb(41, 41, 41) solid;
+   
+}
+.faq-request:hover{
+    border-color:rgb(71, 69, 69);
+    cursor: pointer;
+}
+.faq-request1{
+    display: none;
+}
+
+.faq-request1.click{
+    display: block;
+    background-color: rgba(0, 0, 0, 0.6);
+    width:90%;
+    height: 4rem;
+    margin-left: 2rem;
+    font-size: 1.5rem;
+    padding-left: 2rem;
+
+}
+#proect{
+    margin-left: 9rem;
+    font-size: 2.5rem;
+    margin-top: 4rem;
+}
+#null{
+    background: rgb(37, 0, 74);
+    width:94.5%;
+    height: 10rem;
+    margin: 2rem 0 2rem 2rem;
+    display:flex;
+    border-radius: 20px;
+    
+}
+#null1{
+    font-size: 2rem;
+    padding: 3.5rem;
+    
+}
+#footer{
+    background-color: black;
+    width: 100%;
+    height:auto;
+    border-radius: 20px 20px 0 20px;
+    margin-top: 2rem;
+}
+#end{
+    text-align: center;
+    font-size: 1.3rem;
+}
+#contact1{
+    padding: 2rem 0 4rem 4rem;
+    display: block;
+    a{
+        font-size: 1.5rem;
+        text-decoration:none;
+        color:aqua;
+    }
+}
+#windowBurger{
+    position:absolute;
+}
+#sms{
+    position:absolute;
+    z-index: 1001;
+    margin: 25% 0 0 40%;
+    font-size: 2rem;
+    background: rgba(0, 0, 0, 0.8);
+    width: 25%;
+    height: 10%;
+    text-align: center;
+    padding-top: 0.9%;
+    border-radius: 20px;
+}
+#sms.sms1{
+    display: none;
+}
+/* ======================= */
+/* АДАПТИВ (мобильные) */
+/* ======================= */
+@media (max-width: 768px) {
+    html {
+        font-size: 100%;
+    }
+    
+    /* БАННЕР: оставляем только бургер */
+    #banner {
+        justify-content: flex-end; /* бургер уходит вправо */
+        padding: 0 1rem;
+        height: 4rem;
+        font-size: 1rem;
+    }
+    #home, #nav-about, #proects, #contact,
+    .telegram {
+        display: none; /* скрываем все ссылки и иконки */
+    }
+    #burgerMenu {
+        margin: 0; /* убираем прежний отступ */
+    }
+    
+    /* ГЛАВНЫЙ ЭКРАН */
+    #name {
+        margin: 6rem 0 0 1.5rem;
+        font-size: 3rem;
+    }
+    #rab {
+        margin-left: 1.5rem;
+        font-size: 1.2rem;
+    }
+    #hello {
+        margin: 1rem 1.5rem;
+        padding-right: 0;
+        font-size: 1rem;
+    }
+    #discuss {
+        margin-left: 1.5rem;
+    }
+    
+    /* О СЕБЕ */
+    .about-container {
+        flex-direction: column;
+        padding: 2rem;
+    }
+    #My {
+        margin: 0;
+        font-size: 1.2rem;
+        gap: 1.2rem;
+        
+    }
+    #My1 {
+        font-size: 2rem;
+    }
+    #square {
+        width: 100%;
+        height: auto;
+        margin: 2rem 0 0;
+        padding-bottom: 1.5rem;
+    }
+    li {
+        font-size: 1rem;
+        margin: 0.5rem 0.8rem;
+    }
+    ol li {
+        padding-left: 2rem;
+    }
+    ol li::before {
+        left: 0.5rem;
+        font-size: 0.9rem;
+    }
+    
+    /* УСЛУГИ */
+    #services {
+        margin: 2rem 0 0 1.5rem;
+        font-size: 2rem;
+    }
+    .lending {
+        width: 85%;
+        margin: 1.5rem auto;
+    }
+    
+    /* FAQ */
+    #faq {
+        margin: 2rem 0 0 1.5rem;
+        font-size: 2rem;
+    }
+    .faq-request {
+        width: 90%;
+        margin: 1rem auto 0;
+        padding: 0 1rem;
+        font-size: 1.1rem;
+        height: auto;
+        min-height: 3rem;
+    }
+    .faq-request1.click {
+        width: 90%;
+        margin: 0 auto;
+        font-size: 1rem;
+        height: auto;
+        min-height: 3rem;
+        padding: 0.8rem 1.5rem;
+    }
+    a:active{
+        background: transparent;
+    }
+    a:focus{
+        outline: none;
+    }
+
+    * {
+    -webkit-tap-highlight-color: transparent; /* убирает синюю подсветку при касании на мобильных */
+    }
+    
+    /* ПРОЕКТЫ */
+    #proect {
+        margin: 2rem 0 0 1.5rem;
+        font-size: 2rem;
+    }
+    #null {
+        width: 90%;
+        margin: 1.5rem auto;
+        height: auto;
+    }
+    #null1 {
+        font-size: 1.1rem;
+        padding: 1.5rem;
+    }
+    
+    /* МОДАЛЬНОЕ ОКНО */
+    #window {
+        width: 95%;
+        height: auto;
+        padding-bottom: 2rem;
+    }
+    #close {
+        margin: 0.5rem 0.5rem 0 auto;
+        display: block;
+    }
+    #names, #email, #phone, #send {
+        width: 90%;
+        margin: 1rem auto 0;
+        display: block;
+        font-size: 1.1rem;
+    }
+    #error {
+        margin: 1rem 0 0 5%;
+    }
+    
+    /* БУРГЕР-МЕНЮ (окно) */
+    #windowBurger {
+        position: fixed;
+        top: 4rem; /* сразу под баннером */
+        right: 0.5rem;
+        width: 14rem;
+        height: auto;
+        margin: 0;
+        padding: 1rem 0;
+        border-radius: 0.5rem;
+    }
+    .other, .none {
+        font-size: 1.2rem;
+        margin-top: 1rem;
+    }
+    
+    /* КНОПКА НАВЕРХ */
+    #top {
+        width: 3.5rem;
+        height:3.5rem;
+        font-size: 2rem;
+        bottom: 1rem;
+        right: 1rem;
+    }
+    #top1 {
+        font-size: 1.3rem;
+        padding: 0.1rem 0.6rem 0.6rem;
+    }
+    
+    /* ФУТЕР */
+    #contact1 {
+        padding: 1.5rem;
+    }
+    #contact1 a {
+        font-size: 1.1rem;
+    }
+    #end {
+        font-size: 0.9rem;
+    }
+    
+    /* БЕГУЩАЯ СТРОКА */
+    #servicesCkroll {
+        font-size: 1.2rem;
+    }
+    /* Адаптивное изображение в блоке проектов */
+    #null-img {
+     max-width: 30%;
+     height: auto;
+     display: block;
+    }
+    #sms{
+        top: 50%;
+        right: 17%;
+        text-align: center;
+        background-color: rgba(255, 255, 255, 0.2);
+        width: 77%;
+        height: auto;
+    }
+    #windowBurger{
+        position: absolute;
+    }
+
+}
+
+
+
